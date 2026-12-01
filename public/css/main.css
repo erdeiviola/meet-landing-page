@@ -20,7 +20,7 @@ header {
 .header-img {
   width: 100%;
   aspect-ratio: 2.7;
-  background-image: url("./assets/tablet/image-hero.png");
+  background-image: url("../../assets/tablet/image-hero.png");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -33,6 +33,7 @@ h1 {
   line-height: 110%;
   letter-spacing: 0px;
   color: #28283D;
+  font-size: 48px;
   margin-top: 48px;
 }
 
@@ -239,7 +240,7 @@ button:hover span {
 
 @media screen and (min-width: 64rem) {
   .header-img {
-    background-image: url("./assets/desktop/image-hero-left.png"), url("./assets/desktop/image-hero-right.jpg");
+    background-image: url("../../assets/desktop/image-hero-left.png"), url("../../assets/desktop/image-hero-right.png");
     background-repeat: no-repeat;
     background-position: left 0, right 0;
     background-size: 30% auto, 30% auto;
@@ -250,6 +251,7 @@ button:hover span {
   }
   .container-1-content h1 {
     width: 75%;
+    font-size: 80px;
   }
   .btns {
     flex-direction: row;
