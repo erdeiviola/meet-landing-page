@@ -1,0 +1,288 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #FAFAFA;
+  text-align: center;
+}
+
+header {
+  margin: 48px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.header-img {
+  width: 100%;
+  aspect-ratio: 2.7;
+  background-image: url("/assets/tablet/image-hero.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+h1 {
+  font-family: "Red Hat Display";
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 110%;
+  letter-spacing: 0px;
+  color: #28283D;
+  margin-top: 48px;
+}
+
+.description {
+  font-family: "Red Hat Display";
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 110%;
+  letter-spacing: 0px;
+  color: #87879D;
+  margin: 24px 32px 0;
+}
+
+.btns {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 32px;
+}
+
+button {
+  width: 193px;
+  height: 56px;
+  font-family: "Red Hat Display";
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 150%;
+  letter-spacing: 0px;
+  color: #FAFAFA;
+  background-color: #4D96A9;
+  padding: 16px 40px;
+  margin-bottom: 32px;
+  border: none;
+  border-radius: 29px;
+}
+
+button:hover {
+  background-color: #8FE3F9;
+  cursor: pointer;
+}
+
+button span {
+  color: #8FE3F9;
+}
+
+button:hover span {
+  color: #D9B8FF;
+}
+
+.question-btn {
+  background-color: #855FB1;
+  width: 161px;
+}
+
+.question-btn:hover {
+  background-color: #D9B8FF;
+  color: #8FE3F9;
+}
+
+.container-2 {
+  margin-top: 16px;
+  padding: 0px 32px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+
+.images {
+  display: grid;
+  grid-template-columns: 144px 144px;
+  grid-template-rows: 147.5px 147.5px;
+  gap: 8px 16px;
+  justify-content: center;
+  align-items: center;
+  margin: 64px auto;
+}
+
+.images img {
+  height: 144px;
+  width: auto;
+  border: none;
+  border-radius: 8px;
+}
+
+.text-container {
+  margin: 64px auto;
+}
+
+.text-container h2 {
+  font-family: "Red Hat Display";
+  font-size: 16px;
+  line-height: 110%;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #4D96A9;
+  width: 100%;
+}
+
+.text-container h3 {
+  font-family: "Red Hat Display";
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 110%;
+  letter-spacing: 0px;
+  color: #28283D;
+  margin-top: 16px;
+  margin-bottom: 32px;
+  width: 100%;
+}
+
+.text-container p {
+  font-family: "Red Hat Display";
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 110%;
+  letter-spacing: 0px;
+  color: #87879D;
+  width: 100%;
+}
+
+.number {
+  margin-top: 64px;
+  width: 56px;
+  height: 56px;
+  font-family: "Red Hat Display";
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 150%;
+  letter-spacing: 0px;
+  padding: 16px 8px;
+  border: 1px solid #D1D1DF;
+  border-radius: 50%;
+  position: relative;
+  color: #87879D;
+  background-color: #FAFAFA;
+}
+
+.number::before {
+  content: "";
+  width: 1px;
+  height: 80px;
+  background-color: #D1D1DF;
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+}
+
+.footer {
+  z-index: -1;
+  height: 375px;
+  padding: 64px 32px;
+  background-color: #4D96A9;
+  background-image: linear-gradient(to bottom, rgba(77, 150, 168, 0.9), rgba(77, 150, 168, 0.9)), url("../../assets/tablet/image-footer.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 180%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  top: -60px;
+}
+
+.footer h3 {
+  font-family: "Red Hat Display";
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 110%;
+  letter-spacing: 0px;
+  color: #FAFAFA;
+}
+
+.footer p {
+  font-family: "Red Hat Display";
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 110%;
+  letter-spacing: 0px;
+  color: #FAFAFA;
+  margin: auto;
+  padding: 24px;
+}
+
+.footer button {
+  background-color: #855FB1;
+}
+
+.footer button span {
+  color: #D9B8FF;
+}
+
+.footer button:hover {
+  background-color: #D9B8FF;
+  cursor: pointer;
+}
+
+.footer button:hover span {
+  color: #8FE3F9;
+}
+
+@media screen and (min-width: 64rem) {
+  .header-img {
+    background-image: url("/assets/desktop/image-hero-left.png"), url("/assets/desktop/image-hero-right.png");
+    background-repeat: no-repeat;
+    background-position: left 0, right 0;
+    background-size: 30% auto, 30% auto;
+  }
+  .container-1-content {
+    margin: -475px auto 0;
+    width: 28rem;
+  }
+  .btns {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+  }
+  .images {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 147.5px 147.5px;
+    gap: 16px 16px;
+    justify-content: center;
+    margin: 64px auto -150px;
+  }
+  .text-container {
+    margin: 64px auto 0;
+    width: 34%;
+  }
+  .footer {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+  }
+  .footer h3 {
+    margin-left: 80px;
+    width: 33%;
+  }
+  .footer p {
+    width: 25%;
+    margin: 0;
+    padding: 0;
+  }
+  .footer button {
+    margin-right: 80px;
+  }
+}
+
+/*# sourceMappingURL=main.css.map */

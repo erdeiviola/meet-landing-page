@@ -30,7 +30,7 @@ $Spacing50: 4px;
 @mixin text-preset-2{
     font-family: 'Red Hat Display';
     font-size:40px;
-    font-weight: 700;
+    font-weight: 900;
     line-height:110%;
     letter-spacing: 0px;
 }
@@ -58,4 +58,291 @@ $Spacing50: 4px;
     font-weight: 700;
     line-height:150%;
     letter-spacing: 0px;
+}
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: $White;
+    text-align: center;
+   
+}
+
+header {
+    margin: 48px auto;
+      display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    
+}
+
+.header-img{
+    width:100%;
+    aspect-ratio: 2.7;
+    background-image: url('/assets/tablet/image-hero.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+h1{
+  @include text-preset-1();
+  color:$Slate900;
+  margin-top:48px;
+}
+
+.description{
+  @include text-preset-4();
+  color:$Slate600;
+  margin:24px 32px 0;
+ 
+}
+
+.btns{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 32px;
+}
+
+button{
+    width: 193px;
+    height:56px;
+    @include text-preset-5();
+    color:$White;
+    background-color: $Cyan600;
+    padding: 16px 40px;
+    margin-bottom: 32px;
+    border:none;
+    border-radius: 29px;
+}
+
+button:hover{
+    background-color: $Cyan300;
+    cursor: pointer;
+}
+
+button span{
+    color:$Cyan300;
+}
+
+button:hover span{
+    color:$Purple300;
+}
+
+.question-btn{
+    background-color: $Purple600;
+    width: 161px;
+}
+
+.question-btn:hover{
+    background-color: $Purple300;
+    color:#8FE3F9;
+}
+
+.container-2{
+    margin-top: 16px;
+    padding: 0px 32px 32px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:32px;
+    
+    
+
+}
+
+.images{
+    
+    display: grid;
+    grid-template-columns: 144px 144px;
+    grid-template-rows:  147.5px 147.5px ;
+    gap: 8px 16px;
+    justify-content: center;
+    align-items: center;
+    margin: 64px auto;
+   
+    
+   
+}
+
+.images img{
+    height:144px;
+    width: auto;
+    border:none;
+    border-radius: 8px;
+    
+
+}
+
+.text-container{
+    margin: 64px auto;
+}
+
+.text-container h2{
+    @include text-preset-3;
+    text-transform: uppercase;
+    color: $Cyan600;
+    
+    width: 100%;
+}
+
+.text-container h3 {
+    @include text-preset-2();
+    color: $Slate900;
+    margin-top:16px;
+    margin-bottom: 32px;
+
+    width: 100%;
+}
+
+.text-container p{
+    @include text-preset-4();
+    color: $Slate600;
+    width:100%;
+}
+
+.number{
+    margin-top: 64px;
+    width: 56px;
+    height:56px;
+    @include text-preset-5();
+    padding: 16px 8px;
+    border: 1px solid $Slate300;
+    border-radius: 50%;
+    position: relative;
+    color:$Slate600;
+    background-color: $White;
+    
+
+}
+
+.number::before{
+    content:"";
+    width:1px;
+    height:80px;
+    background-color:$Slate300;
+    position: absolute;
+    left:50%;
+    bottom: 100%;
+}
+
+
+.footer{
+    z-index: -1;
+    height: 375px;
+    padding: 64px 32px;
+    background-color: $Cyan600;
+    background-image: 
+       linear-gradient(to bottom, rgba(77, 150, 168, 0.9), rgba(77, 150, 168, 0.9)),
+         url('../../assets/tablet/image-footer.jpg');
+    
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 180%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    top: -60px;
+    
+}
+
+.footer h3{
+    @include text-preset-2();
+    color:$White;
+}
+
+.footer p{
+    @include text-preset-4();
+    color:$White;
+    margin: auto;
+    padding: 24px;
+}
+
+.footer button{
+  background-color: $Purple600;
+}
+
+.footer button span{
+     color: $Purple300;
+}
+
+.footer button:hover{
+    background-color: $Purple300;
+    cursor: pointer;
+}
+
+.footer button:hover span{
+    color:$Cyan300;
+}
+
+@media screen and (min-width:64rem) {
+    .header-img{ 
+        background-image: url('/assets/desktop/image-hero-left.png'), url('/assets/desktop/image-hero-right.png');
+        background-repeat: no-repeat;
+        background-position: left 0 ,right 0;
+        background-size: 30% auto,  30%  auto;
+}
+    .container-1-content{
+        margin: -475px auto 0;
+        width: 28rem;
+        
+        h1{ width: 75%;}
+        
+    }
+
+
+
+    .btns{
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+    }
+
+    .images{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows:  147.5px 147.5px ;
+        gap: 16px 16px;
+        justify-content: center;
+        margin: 64px auto -150px;
+    }
+
+    .text-container{
+        margin: 64px auto 0;
+        width: 34%;
+    }
+
+    .footer{
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
+    }
+
+    .footer h3{
+        margin-left: 80px;
+        width: 33%}
+
+    .footer p{
+        width: 25%;
+        margin: 0;
+        padding: 0;}
+
+    .footer button{
+        margin-right: 80px;
+      
+    }
 }
