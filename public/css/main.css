@@ -20,7 +20,7 @@ header {
 .header-img {
   width: 100%;
   aspect-ratio: 2.7;
-  background-image: url("../../assets/tablet/image-hero.png");
+  background-image: url("./assets/tablet/image-hero.png");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -239,7 +239,7 @@ button:hover span {
 
 @media screen and (min-width: 64rem) {
   .header-img {
-    background-image: url("../../assets/desktop/image-hero-left.png"), url("../../assets/desktop/image-hero-right.png");
+    background-image: url("./assets/desktop/image-hero-left.png"), url("./assets/desktop/image-hero-right.jpg");
     background-repeat: no-repeat;
     background-position: left 0, right 0;
     background-size: 30% auto, 30% auto;
