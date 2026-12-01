@@ -32,7 +32,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [https://github.com/erdeiviola/meet-landing-page.git](https://github.com/erdeiviola/meet-landing-page.git)
-- Live Site URL: [https://erdeiviola.github.io/meet-landing-page/](hhttps://erdeiviola.github.io/meet-landing-page/)
+- Live Site URL: [https://erdeiviola.github.io/meet-landing-page/](https://erdeiviola.github.io/meet-landing-page/)
 
 ## My process
 
